@@ -77,7 +77,7 @@ public:
     }
 };
 
-//Function to generate account number random
+//Function to generate account number
 long long int generateAccountNumber() {
     long long int num = 10000000000 + rand() % 90000000000;
     return num;
